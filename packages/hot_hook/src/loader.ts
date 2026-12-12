@@ -246,7 +246,7 @@ export class HotHookLoader {
     }
 
     return then(nextLoad(url, context), (result) => {
-      if (result.format !== 'module') return result
+      if (result.format !== 'module' && result.format !== 'module-typescript') return result
 
       /**
        * Decode explicitly: `source` can be a Uint8Array, e.g. when a
