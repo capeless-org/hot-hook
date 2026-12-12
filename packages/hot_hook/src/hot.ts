@@ -55,6 +55,7 @@ class Hot {
       process.send?.({ type: 'hot-hook:invalidated', paths: message.paths })
 
       for (const url of message.paths) {
+        this.#options.onInvalidated?.(url)
         const callback = this.#disposeCallbacks.get(url)
         callback?.()
       }

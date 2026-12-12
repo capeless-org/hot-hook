@@ -180,7 +180,7 @@ export const config = {
 }
 ```
 
-If this file is modified, then hot hook will call the `onFullReloadAsked` function, which you can specify in the options of `hot.init`. Otherwise, by default it will just send a message to the parent process to reload the module.
+If this file is modified, then hot hook will call the `onFullReloadAsked` function, which you can specify in the options of `hot.init`. Otherwise, by default it will just send a message to the parent process to reload the module and call the `onInvalidated` function in the options of `hot.init`.
 
 ## How it works ?
 

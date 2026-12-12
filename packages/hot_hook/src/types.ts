@@ -16,6 +16,12 @@ export interface InitOptions {
   onFullReloadAsked?: () => void
 
   /**
+   * OnInvalidated is called when a reloadable file changes.
+   * @param url Path of the file.
+   */
+  onInvalidated?: (path: string) => void
+
+  /**
    * Paths that will not be watched by the hook.
    * @default ['/node_modules/']
    */
